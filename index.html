@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>거리 측정 앱</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <h1>거리 측정 앱</h1>
+    <p>OpenStreetMap Nominatim으로 출발지와 도착지를 조회하고 총 거리를 계산합니다.</p>
+
+    <label>
+      출발지
+      <input id="originInput" type="text" placeholder="예: 서울역" />
+    </label>
+
+    <label>
+      도착지
+      <input id="destinationInput" type="text" placeholder="예: 광화문" />
+    </label>
+
+    <button id="calculateButton">거리 측정</button>
+
+    <div id="result" class="result" hidden>
+      <p id="distanceText"></p>
+      <a id="mapLink" class="map-link" href="#" target="_blank" rel="noreferrer noopener">지도에서 보기</a>
+    </div>
+
+    <div id="error" class="error" hidden></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
